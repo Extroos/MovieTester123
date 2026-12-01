@@ -305,9 +305,7 @@
   "gateways": {
     "vixsrc": "https://vixsrc.to",
     "vixsrc_mirrors": [
-      "https://vixsrc.to",
-      "https://vixsrc.cc",
-      "https://vixsrc.xyz"
+      "https://vixsrc.to"
     ],
     "pass": "https://vidcore.net",
     "pass_xpass": "https://play.xpass.top",
